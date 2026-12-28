@@ -1,0 +1,91 @@
+:root {
+  --accent: #2563eb;
+  --accent-dark: #1d4ed8;
+}
+
+body {
+  background: #f5f6f8;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+.app {
+  max-width: 560px;
+}
+
+.card {
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+/* Use one blue accent for all Bootstrap primary elements */
+.btn {
+  border-radius: 0.6rem;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-bg: var(--accent-dark);
+  --bs-btn-hover-border-color: var(--accent-dark);
+  --bs-btn-active-bg: var(--accent-dark);
+  --bs-btn-active-border-color: var(--accent-dark);
+  --bs-btn-disabled-bg: var(--accent);
+  --bs-btn-disabled-border-color: var(--accent);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-bg: var(--accent);
+  --bs-btn-hover-border-color: var(--accent);
+  --bs-btn-active-bg: var(--accent-dark);
+  --bs-btn-active-border-color: var(--accent-dark);
+  --bs-btn-disabled-color: var(--accent);
+  --bs-btn-disabled-border-color: var(--accent);
+}
+
+.form-check-input:checked {
+  background-color: var(--accent);
+  border-color: var(--accent);
+}
+
+.form-range::-webkit-slider-thumb {
+  background: var(--accent);
+}
+
+.form-range::-moz-range-thumb {
+  background: var(--accent);
+}
+
+.password-output {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 1.15rem;
+  resize: none;
+  overflow: hidden;
+  word-break: break-all;
+  background: #f9fafb;
+}
+
+.length-number {
+  width: 5.5rem;
+  text-align: center;
+}
+
+/* Strength meter: four bars, filled according to data-level (1 to 4) */
+.strength-meter {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 4px;
+}
+
+.strength-meter span {
+  height: 6px;
+  border-radius: 3px;
+  background: #e5e7eb;
+}
+
+.strength-meter[data-level="1"] span:nth-child(-n + 1) { background: #dc2626; }
+.strength-meter[data-level="2"] span:nth-child(-n + 2) { background: #d97706; }
+.strength-meter[data-level="3"] span:nth-child(-n + 3) { background: var(--accent); }
+.strength-meter[data-level="4"] span { background: #16a34a; }
